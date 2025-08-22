@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejemplos de Eventos en JavaScript</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container py-5">
+        <h1 class="text-center mb-4">Ejemplos de Eventos en JavaScript</h1>
+
+        <!-- Ejemplo con for -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Ejemplo con <code>for</code></h5>
+                <p>Lista de frutas generada desde un arreglo en JavaScript:</p>
+                <ul id="listaFrutas" class="list-group"></ul>
+                 <!-- <ul class="list-group">
+                    <li>Fruta 1</li>
+                    <li>Fruta 2</li>
+                    <li>...</li>
+                 </ul> -->
+            </div>
+        </div>
+
+
+        <!-- Evento Click -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Evento <code>click</code></h5>
+                <p class="card-text">Haz clic en el botón para cambiar el texto.</p>
+                <button id="btnClick" class="btn btn-primary">
+                    Haz clic aquí
+                </button>
+                <p id="clickOutput" class="mt-2 text-success fw-bold"></p>
+            </div>
+        </div>
+
+        <!-- Evento MouseOver -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Evento <code>mouseover</code></h5>
+                <p>Pasa el mouse sobre este recuadro:</p>
+                <div id="boxHover" class="p-5 bg-secondary text-white text-center rounded">
+                    Pasa el mouse por aquí
+                </div>
+            </div>
+        </div>
+
+        <!-- Evento Keyup -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Evento <code>keyup</code></h5>
+                <input type="text" id="inputTexto" class="form-control" placeholder="Escribe algo...">
+                <p class="mt-2">Texto escrito: <span id="inputOutput" class="fw-bold"></span></p>
+            </div>
+        </div>
+
+        <!-- Evento Change -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Evento <code>change</code></h5>
+                <select id="selectColor" class="form-select">
+                    <option value="">Selecciona un color</option>
+                    <option value="rojo">Rojo</option>
+                    <option value="azul">Azul</option>
+                    <option value="verde">Verde</option>
+                </select>
+                <p class="mt-2">Color seleccionado: <span id="colorOutput" class="fw-bold"></span></p>
+            </div>
+        </div>
+
+
+        <!-- Evento Submit -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Evento <code>submit</code></h5>
+                <form id="formNombre">
+                    <div class="mb-3">
+                        <label for="inputNombre" class="form-label">Escribe tu nombre:</label>
+                        <input type="text" id="inputNombre" class="form-control" placeholder="Tu nombre">
+                    </div>
+                    <button type="submit" class="btn btn-success">Enviar</button>
+                </form>
+                <p class="mt-2">Resultado: <span id="submitOutput" class="fw-bold"></span></p>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
